@@ -10,7 +10,7 @@ Professor Scraper is a tool designed to scrape information about professors from
 
 # Installation
 Clone the Repository:
-git clone https://github.com/username/professor_scraper.git
+git clone https://github.com/tasim313/professor_scraper.git
 
 Navigate to the Directory:
 cd professor_scraper
